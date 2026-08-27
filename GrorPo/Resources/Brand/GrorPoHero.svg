@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="40" x2="1080" y2="660" gradientUnits="userSpaceOnUse"><stop stop-color="#FAFCFF"/><stop offset="1" stop-color="#EAF3FF"/></linearGradient>
+    <linearGradient id="core" x1="500" y1="250" x2="700" y2="470" gradientUnits="userSpaceOnUse"><stop stop-color="#53B7FF"/><stop offset="1" stop-color="#0877E8"/></linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="220%"><feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#185A9D" flood-opacity=".22"/></filter>
+  </defs>
+  <rect width="1200" height="700" rx="56" fill="url(#bg)"/>
+  <circle cx="600" cy="352" r="238" fill="none" stroke="#1686EF" stroke-opacity=".11" stroke-width="2"/>
+  <circle cx="600" cy="352" r="188" fill="none" stroke="#1686EF" stroke-opacity=".16" stroke-width="2" stroke-dasharray="8 14"/>
+  <path d="M600 329 600 159M572 373 358 510M628 373 842 510" fill="none" stroke="#3C98ED" stroke-opacity=".38" stroke-width="5" stroke-linecap="round" stroke-dasharray="5 13"/>
+  <g filter="url(#shadow)">
+    <rect x="498" y="250" width="204" height="204" rx="64" fill="url(#core)"/>
+    <rect x="499" y="251" width="202" height="202" rx="63" fill="none" stroke="#FFF" stroke-opacity=".58" stroke-width="3"/>
+  </g>
+  <g transform="translate(536 289)">
+    <rect x="10" y="16" width="96" height="116" rx="16" fill="#FFF" fill-opacity=".46" transform="rotate(-9 58 74)"/>
+    <rect x="23" y="8" width="96" height="116" rx="16" fill="#FFF" fill-opacity=".72" transform="rotate(6 71 66)"/>
+    <rect x="18" y="15" width="96" height="116" rx="16" fill="#FFF"/>
+    <path d="M82 15v31h32" fill="#D9EEFF"/>
+    <path d="M42 66h48M42 84h36" stroke="#1886EF" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="469" y="88" width="262" height="120" rx="38" fill="#FFF" fill-opacity=".92"/>
+    <rect x="470" y="89" width="260" height="118" rx="37" fill="none" stroke="#8ED1FF" stroke-opacity=".62" stroke-width="2"/>
+    <path d="m557 158 28-29 20 21 18-18 29 29" fill="none" stroke="#1686EF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="633" cy="123" r="10" fill="#1686EF"/>
+    <text x="600" y="190" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="20" font-weight="650" fill="#28506F">TRANSFORM</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="225" y="457" width="262" height="120" rx="38" fill="#FFF" fill-opacity=".92"/>
+    <rect x="226" y="458" width="260" height="118" rx="37" fill="none" stroke="#8ED1FF" stroke-opacity=".62" stroke-width="2"/>
+    <path d="M329 494h54v43h-54zM322 489h68v10h-68z" fill="none" stroke="#1686EF" stroke-width="7" stroke-linejoin="round"/>
+    <text x="356" y="558" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="20" font-weight="650" fill="#28506F">KEEP</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="713" y="457" width="262" height="120" rx="38" fill="#FFF" fill-opacity=".92"/>
+    <rect x="714" y="458" width="260" height="118" rx="37" fill="none" stroke="#8ED1FF" stroke-opacity=".62" stroke-width="2"/>
+    <path d="M816 519h28c22 0 20-28 42-28M844 519c22 0 20 28 42 28M878 482l10 9-10 9M878 538l10 9-10 9" fill="none" stroke="#1686EF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="844" y="558" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="20" font-weight="650" fill="#28506F">ROUTE</text>
+  </g>
+  <path d="M146 270c85-90 190-134 315-132" fill="none" stroke="#63BBFA" stroke-width="8" stroke-linecap="round" opacity=".45"/>
+  <circle cx="143" cy="272" r="9" fill="#1686EF" opacity=".65"/>
+</svg>
